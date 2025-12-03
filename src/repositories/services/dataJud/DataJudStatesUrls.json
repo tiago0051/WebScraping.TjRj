@@ -1,0 +1,12 @@
+[
+    {
+        "codigo": "819",
+        "uf": "RJ",
+        "url": "https://api-publica.datajud.cnj.jus.br/api_publica_tjrj/_search"
+    },
+    {
+        "codigo": "808",
+        "uf": "ES",
+        "url": "https://api-publica.datajud.cnj.jus.br/api_publica_tjes/_search"
+    }
+]
